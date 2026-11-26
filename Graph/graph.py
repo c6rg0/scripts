@@ -26,7 +26,7 @@ y = np.array([13, 16, 9, 8, 3, 10, 4, 12])
 
 plt.plot(x, y)
 
-plt.xlabel("Grades (16 is A+, 1 is U)")
-plt.ylabel("First test to latest test")
+plt.xlabel("Numbers")
+plt.ylabel("First to last")
 
 plt.show()

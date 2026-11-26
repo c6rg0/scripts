@@ -37,7 +37,7 @@ elif [[ $hour -ge $lateDusk ]] && [[ $hour -lt $nightTime ]]; then
     awww img $duskWallpaper
 
 # Night time 
-elif [[ $hour -ge $nightTime ]] && [[ $hour -lt $earlyDusk ]]; then
-    gammastep -O 4500K
-    awww $nightWallpaper
+elif [[ $hour -ge $nightTime ]] || [[ $hour -lt $earlyDusk ]]; then
+    gammastep -O 4500K &
+    awww img $nightWallpaper
 fi

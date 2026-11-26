@@ -1,14 +1,6 @@
 #!/usr/bin/env bash
 # Dependencies: bash, coreutils, yt-dlp, ffmpeg
 #
-create_temp()
-{ 
-    RANDOM_DIR=$(/usr/bin/env date | sha256sum)
-    RANDOM_DIR=${RANDOM_DIR:0:64}
-
-    mkdir -p "/tmp/$RANDOM_DIR"
-    cd "/tmp/$RANDOM_DIR"
-}
 
 youtube()
 {
@@ -41,9 +33,11 @@ location()
     fi
 
     cd ~
-    rm -rf "/tmp/$RANDOM_DIR"
+    rm -rf "/tmp/music.sh"
 }
 
-create_temp
+mkdir -p "/tmp/music.sh"
+cd "/tmp/music.sh"
+
 youtube
 location
